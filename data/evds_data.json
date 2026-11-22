@@ -1,45 +1,45 @@
 {
   "meta": {
-    "guncelleme_zamani": "2026-11-15T10:30:34.851018",
+    "guncelleme_zamani": "2026-11-22T10:52:17.579113",
     "veri_kaynagi": "TCMB EVDS3",
     "kaynak_url": "https://evds3.tcmb.gov.tr",
-    "donem": "01-12-2023 - 15-11-2026"
+    "donem": "08-12-2023 - 22-11-2026"
   },
   "ozet": {
     "konut_endeks_turkiye": {
-      "son_tarih": "2026-09",
-      "son_deger": 239.38,
-      "yillik_degisim_yuzde": 22.34
+      "son_tarih": "2026-10",
+      "son_deger": 240.93,
+      "yillik_degisim_yuzde": 21.15
     },
     "konut_endeks_istanbul": {
-      "son_tarih": "2026-09",
-      "son_deger": 230.85,
-      "yillik_degisim_yuzde": 26.79
+      "son_tarih": "2026-10",
+      "son_deger": 233.13,
+      "yillik_degisim_yuzde": 24.76
     },
     "konut_endeks_ankara": {
-      "son_tarih": "2026-09",
-      "son_deger": 265.17,
-      "yillik_degisim_yuzde": 22.03
+      "son_tarih": "2026-10",
+      "son_deger": 269.18,
+      "yillik_degisim_yuzde": 22.71
     },
     "konut_endeks_izmir": {
-      "son_tarih": "2026-09",
-      "son_deger": 231.42,
-      "yillik_degisim_yuzde": 20.97
+      "son_tarih": "2026-10",
+      "son_deger": 229.87,
+      "yillik_degisim_yuzde": 17.91
     },
     "konut_endeks_antalya": {
-      "son_tarih": "2026-09",
-      "son_deger": 201.11,
-      "yillik_degisim_yuzde": 20.01
+      "son_tarih": "2026-10",
+      "son_deger": 201.92,
+      "yillik_degisim_yuzde": 21.77
     },
     "konut_endeks_bursa": {
-      "son_tarih": "2026-09",
-      "son_deger": 237.34,
-      "yillik_degisim_yuzde": 22.12
+      "son_tarih": "2026-10",
+      "son_deger": 238.84,
+      "yillik_degisim_yuzde": 20.36
     },
     "konut_endeks_adana": {
-      "son_tarih": "2026-09",
-      "son_deger": 220.39,
-      "yillik_degisim_yuzde": 21.54
+      "son_tarih": "2026-10",
+      "son_deger": 214.99,
+      "yillik_degisim_yuzde": 15.42
     },
     "kira_endeks": {
       "son_tarih": "2026-01",
@@ -216,8 +216,13 @@
       },
       {
         "tarih": "2026-09",
-        "deger": 239.38,
-        "yillik_degisim_yuzde": 22.34
+        "deger": 239.18,
+        "yillik_degisim_yuzde": 22.24
+      },
+      {
+        "tarih": "2026-10",
+        "deger": 240.93,
+        "yillik_degisim_yuzde": 21.15
       }
     ],
     "konut_endeks_istanbul": [
@@ -388,8 +393,13 @@
       },
       {
         "tarih": "2026-09",
-        "deger": 230.85,
-        "yillik_degisim_yuzde": 26.79
+        "deger": 230.51,
+        "yillik_degisim_yuzde": 26.61
+      },
+      {
+        "tarih": "2026-10",
+        "deger": 233.13,
+        "yillik_degisim_yuzde": 24.76
       }
     ],
     "konut_endeks_ankara": [
@@ -560,8 +570,13 @@
       },
       {
         "tarih": "2026-09",
-        "deger": 265.17,
-        "yillik_degisim_yuzde": 22.03
+        "deger": 264.9,
+        "yillik_degisim_yuzde": 21.91
+      },
+      {
+        "tarih": "2026-10",
+        "deger": 269.18,
+        "yillik_degisim_yuzde": 22.71
       }
     ],
     "konut_endeks_izmir": [
@@ -732,8 +747,13 @@
       },
       {
         "tarih": "2026-09",
-        "deger": 231.42,
-        "yillik_degisim_yuzde": 20.97
+        "deger": 231.28,
+        "yillik_degisim_yuzde": 20.9
+      },
+      {
+        "tarih": "2026-10",
+        "deger": 229.87,
+        "yillik_degisim_yuzde": 17.91
       }
     ],
     "konut_endeks_antalya": [
@@ -904,8 +924,13 @@
       },
       {
         "tarih": "2026-09",
-        "deger": 201.11,
-        "yillik_degisim_yuzde": 20.01
+        "deger": 200.43,
+        "yillik_degisim_yuzde": 19.6
+      },
+      {
+        "tarih": "2026-10",
+        "deger": 201.92,
+        "yillik_degisim_yuzde": 21.77
       }
     ],
     "konut_endeks_bursa": [
@@ -1076,8 +1101,13 @@
       },
       {
         "tarih": "2026-09",
-        "deger": 237.34,
-        "yillik_degisim_yuzde": 22.12
+        "deger": 237.48,
+        "yillik_degisim_yuzde": 22.19
+      },
+      {
+        "tarih": "2026-10",
+        "deger": 238.84,
+        "yillik_degisim_yuzde": 20.36
       }
     ],
     "konut_endeks_adana": [
@@ -1248,8 +1278,13 @@
       },
       {
         "tarih": "2026-09",
-        "deger": 220.39,
-        "yillik_degisim_yuzde": 21.54
+        "deger": 219.6,
+        "yillik_degisim_yuzde": 21.11
+      },
+      {
+        "tarih": "2026-10",
+        "deger": 214.99,
+        "yillik_degisim_yuzde": 15.42
       }
     ],
     "kira_endeks": [
